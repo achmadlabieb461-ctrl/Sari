@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kumpulan Aib</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Quicksand:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigasi -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="nav-title">Kumpulan Aib</h1>
+            <ul class="nav-menu">
+                <li><a href="#pembuka">Pembuka</a></li>
+                <li><a href="#cerita-awal">Cerita Awal</a></li>
+                <li><a href="#galeri">Galeri</a></li>
+                <li><a href="#penutup">Penutup</a></li>
+            </ul>
+            <button class="menu-toggle"><i class="fas fa-bars"></i></button>
+        </div>
+    </nav>
+
+
+
+    <!-- Section Galeri Kenangan (dengan fitur upload & hapus) -->
+    <section id="galeri" class="section galeri-section">
+        <div class="section-container">
+            <h2 class="section-title">Galeri </h2>
+            <p class="section-subtitle">Upload foto</p>
+            <!-- Form Upload (Desain Baru-->
+<div class="upload-form">
+    <h3>Tambah foto baru</h3>
+    <div class="upload-area" id="uploadArea">
+        <div class="upload-preview" id="uploadPreview">
+            <i class="fas fa-cloud-upload-alt"></i>
+            <p>Drag & drop foto di sini atau klik untuk memilih</p>
+            <span class="file-info">Format: JPG, PNG, GIF (Maks 5MB)</span>
+        </div>
+        <input type="file" id="foto-upload" accept="image/*" hidden>
+        <button type="button" class="btn-pilih" id="pilihFotoBtn">
+            <i class="fas fa-folder-open"></i> Pilih Foto
+        </button>
+    </div>
+    <div class="form-group">
+        <label for="caption"><i class="fas fa-pen"></i> Tulis Cerita</label>
+        <textarea id="caption" rows="3" placeholder="Ceritakan momen di balik foto ini..."></textarea>
+    </div>
+    <button id="tambah-foto-btn" class="btn-tambah">
+        <i class=></i> Simpan Kenangan
+    </button>
+</div>
+
+            <!-- Grid Galeri -->
+            <div class="galeri-grid" id="galeri-grid"></div>
+        </div>
+    </section>
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
